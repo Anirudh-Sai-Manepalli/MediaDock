@@ -1,0 +1,7 @@
+MusicFolder = "/data/data/com.termux/files/home/music-server/music/mega"
+DataFolder = "/data/data/com.termux/files/home/music-server/data"
+Address = "127.0.0.1"
+Port = 4533
+Scanner.Enabled = true
+Scanner.Schedule = "@every 6h"
+LogLevel = "info"
