@@ -14,6 +14,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.mediadock.viewmodel.DashboardViewModel
 import org.json.JSONObject
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun Dashboard(vm: DashboardViewModel = viewModel()) {
     var tab by remember { mutableStateOf("Overview") }
